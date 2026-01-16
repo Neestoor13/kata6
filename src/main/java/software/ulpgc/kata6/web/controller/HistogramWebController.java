@@ -1,7 +1,7 @@
-package software.ulpgc.kata6;
+package software.ulpgc.kata6.web.controller;
 
 import io.javalin.http.Context;
-import org.jetbrains.annotations.NotNull;
+import software.ulpgc.kata6.web.adapter.HistogramWebAdapter;
 
 import java.sql.SQLException;
 

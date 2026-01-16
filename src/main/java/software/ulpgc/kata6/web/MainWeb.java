@@ -1,8 +1,8 @@
-package software.ulpgc.kata6;
+package software.ulpgc.kata6.web;
 
 import io.javalin.Javalin;
 import io.javalin.http.Context;
-import org.jetbrains.annotations.NotNull;
+import software.ulpgc.kata6.web.controller.HistogramWebController;
 
 public class MainWeb {
     static void main(String[] args) {

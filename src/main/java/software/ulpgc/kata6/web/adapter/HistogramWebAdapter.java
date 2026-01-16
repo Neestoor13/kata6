@@ -1,6 +1,8 @@
-package software.ulpgc.kata6;
+package software.ulpgc.kata6.web.adapter;
 
+import software.ulpgc.kata6.application.HistogramWebService;
 import software.ulpgc.kata6.viewmodel.Histogram;
+import software.ulpgc.kata6.web.dto.HistogramWebDto;
 
 import java.sql.SQLException;
 

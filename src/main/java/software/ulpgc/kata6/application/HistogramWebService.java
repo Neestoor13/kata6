@@ -1,6 +1,5 @@
-package software.ulpgc.kata6;
+package software.ulpgc.kata6.application;
 
-import software.ulpgc.kata6.application.*;
 import software.ulpgc.kata6.model.Movie;
 import software.ulpgc.kata6.tasks.HistogramBuilder;
 import software.ulpgc.kata6.viewmodel.Histogram;
